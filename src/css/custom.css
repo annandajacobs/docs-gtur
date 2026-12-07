@@ -1,0 +1,27 @@
+/**
+ * Cores do GTur: vermelho do logotipo como cor primária.
+ */
+
+:root {
+  --ifm-color-primary: #d4151d;
+  --ifm-color-primary-dark: #bf131a;
+  --ifm-color-primary-darker: #b41219;
+  --ifm-color-primary-darkest: #940f14;
+  --ifm-color-primary-light: #d82c34;
+  --ifm-color-primary-lighter: #da383f;
+  --ifm-color-primary-lightest: #e15b61;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+/* Tema escuro: tom mais claro para manter o contraste. */
+[data-theme='dark'] {
+  --ifm-color-primary: #ff6b70;
+  --ifm-color-primary-dark: #e66065;
+  --ifm-color-primary-darker: #d95b5f;
+  --ifm-color-primary-darkest: #b24b4e;
+  --ifm-color-primary-light: #ff7a7e;
+  --ifm-color-primary-lighter: #ff8185;
+  --ifm-color-primary-lightest: #ff979b;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
