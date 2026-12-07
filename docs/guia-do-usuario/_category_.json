@@ -1,0 +1,9 @@
+{
+  "label": "Guia do Usuário",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "Como instalar o GTur e usar suas principais funcionalidades.",
+    "slug": "/category/guia-do-usuario"
+  }
+}
